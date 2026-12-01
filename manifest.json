@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-01T04:07:04.096Z",
+  "generatedAt": "2026-12-01T04:36:15.005Z",
   "size": 512,
   "orbitFallbackSize": 512,
-  "format": "png",
+  "format": "gif",
   "scenes": [
     "idle",
     "thinking",
@@ -44,5 +44,6 @@
     "deepseek",
     "antigravity",
     "mixed"
-  ]
+  ],
+  "gifSize": 256
 }
