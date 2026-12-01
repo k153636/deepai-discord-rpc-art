@@ -1,0 +1,48 @@
+{
+  "generatedAt": "2026-12-01T04:07:04.096Z",
+  "size": 512,
+  "orbitFallbackSize": 512,
+  "format": "png",
+  "scenes": [
+    "idle",
+    "thinking",
+    "coding",
+    "terminal",
+    "reading",
+    "web",
+    "waiting",
+    "done",
+    "error"
+  ],
+  "characters": [
+    "t3",
+    "claude",
+    "codex",
+    "grok",
+    "gemini",
+    "cursor",
+    "opencode",
+    "muse",
+    "mistral",
+    "pi",
+    "antigravity",
+    "deepseek",
+    "deepai",
+    "generic"
+  ],
+  "orbitFallbackMax": 6,
+  "orbitFallbackConductors": [
+    "deepai",
+    "deepseek",
+    "claude",
+    "codex"
+  ],
+  "orbitFallbackHelpers": [
+    "claude",
+    "codex",
+    "grok",
+    "deepseek",
+    "antigravity",
+    "mixed"
+  ]
+}
