@@ -1,8 +1,9 @@
 {
-  "generatedAt": "2026-12-01T04:36:15.005Z",
+  "generatedAt": "2026-12-09T11:56:26.420Z",
   "size": 512,
   "orbitFallbackSize": 512,
-  "format": "gif",
+  "gifSize": 256,
+  "format": "both",
   "scenes": [
     "idle",
     "thinking",
@@ -16,6 +17,7 @@
   ],
   "characters": [
     "t3",
+    "capy",
     "claude",
     "codex",
     "grok",
@@ -44,6 +46,5 @@
     "deepseek",
     "antigravity",
     "mixed"
-  ],
-  "gifSize": 256
+  ]
 }
