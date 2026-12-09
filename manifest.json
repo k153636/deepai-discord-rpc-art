@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T11:56:26.420Z",
+  "generatedAt": "2026-12-09T11:59:45.735Z",
   "size": 512,
   "orbitFallbackSize": 512,
   "gifSize": 256,
@@ -37,7 +37,8 @@
     "deepai",
     "deepseek",
     "claude",
-    "codex"
+    "codex",
+    "capy"
   ],
   "orbitFallbackHelpers": [
     "claude",
@@ -45,6 +46,7 @@
     "grok",
     "deepseek",
     "antigravity",
+    "capy",
     "mixed"
   ]
 }
